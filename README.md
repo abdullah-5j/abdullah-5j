@@ -17,12 +17,6 @@ I'm a **Security Researcher** working with **Team Air2Shell**, primarily interes
 
 I like taking unfamiliar software apart, understanding how it works and finding security gaps that are easy to miss. My work ranges from studying Windows internals and memory corruption to analysing Android malware and exploring network security.
 
-I also spend a fair amount of time playing CTFs, experimenting with new ideas and documenting what I learn through technical writeups.
-
-🌐 **Portfolio:** [abdullah5j.me](https://abdullah5j.me)
-
-✍️ **Writeups & Research:** [writeups.abdullah5j.me](https://writeups.abdullah5j.me)
-
 ---
 
 ## Certifications

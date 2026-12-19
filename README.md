@@ -1,100 +1,70 @@
-<div align="center">
+<h1 align="center">Muhammad Abdullah</h1>
 
-# Muhammad Abdullah
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A9B1BA&center=true&vCenter=true&width=560&lines=Cybersecurity+Student;Offensive+Security+Learner;CTF+Player;Binary+Exploitation+%26+Reverse+Engineering;AI+Security+%26+Prompt+Injection;Linux+%26+System+Security"
-  alt="Typing SVG"
-/>
-
-</div>
-
----
-
-## About Me
-
-I'm a **Cybersecurity student** focused on offensive security and developing practical skills through hands-on labs, CTFs, and security research.
-My current interests include **Web Application Security, Binary Exploitation, Reverse Engineering, AI Security (Prompt Injection & Jailbreaking), and Linux Systems**. I enjoy understanding vulnerabilities at both the application and low-level system layers rather than relying only on automated tools.
-
----
-
-## Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/muhammadabdullah5j"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark" height="48" alt="LinkedIn" /></a>&nbsp;
-<a href="https://x.com/abdullah5j009"><img src="https://go-skill-icons.vercel.app/api/icons?i=x&theme=dark" height="48" alt="X" /></a>&nbsp;
-<a href="mailto:abdullah5j009@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail&theme=dark" height="48" alt="Email" /></a>&nbsp;
-<a href="https://discordapp.com/users/notabdu11ah"><img src="https://go-skill-icons.vercel.app/api/icons?i=discord&theme=dark" height="48" alt="Discord" /></a>&nbsp;
+<p align="center">
+  Security Researcher · Team Air2Shell
 </p>
 
----
-
-## Languages
-
-<p align="left">
-
-<img
-  src="https://go-skill-icons.vercel.app/api/icons?i=cpp,bash,java,python,html,css,js,assembly&theme=dark&perline=8"
-  alt="Programming Languages"
-/>
-
+<p align="center">
+  <a href="https://abdullah5j.me">Portfolio</a> &nbsp;/
+  &nbsp;<a href="https://writeups.abdullah5j.me">Writeups</a> &nbsp;/
+  &nbsp;<a href="https://www.linkedin.com/in/muhammadabdullah5j">LinkedIn</a> &nbsp;/
+  &nbsp;<a href="https://x.com/abdullah5j009">X</a>
 </p>
 
----
+<br>
 
+## About
 
-## Tools & Technologies
+I go by **verox** online. I'm a security researcher interested in
+understanding how software works, where it breaks and what gets
+overlooked.
 
-<p align="left">
+Most of my time goes into reverse engineering, binary exploitation,
+malware analysis and exploring unfamiliar systems. I also play CTFs
+and occasionally write about things I find interesting.
 
-<img
-  src="https://go-skill-icons.vercel.app/api/icons?i=linux,git,github,vscode,burpsuite,wireshark,docker,kali&theme=dark&perline=8"
-  alt="Tools and Technologies"
-/>
+Currently working with **Team Air2Shell**.
 
+## Certifications
+
+| Certification | Issuer | Experience |
+| :--- | :--- | :--- |
+| CJCA | Hack The Box | [Read my thoughts ↗](https://writeups.abdullah5j.me/thoughts/cjca-experience/) |
+| CRTA | CyberWarFare Labs | [Read my experience ↗](https://writeups.abdullah5j.me/thoughts/crta-experience/) |
+
+## Interests
+
+- Reverse Engineering & Binary Exploitation
+- Malware Analysis
+- Windows & Linux Internals
+- Web Application Security
+- AI Security
+- Network Security
+
+## Languages & Tools
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,python,bash,java,assembly,js&theme=dark&perline=6" alt="Languages" />
 </p>
 
----
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=linux,kali,git,docker,wireshark,burpsuite&theme=dark&perline=6" alt="Tools" />
+</p>
 
-## Cybersecurity Platforms
+## Platforms
 
-### TryHackMe
+[Hack The Box](https://app.hackthebox.com/users/2654143)
+&ensp;·&ensp;
+[TryHackMe](https://tryhackme.com/p/verox.)
 
-<div align="center">
+## Contact
 
-<a href="https://tryhackme.com/p/verox.">
-  <strong>View TryHackMe Profile →</strong>
-</a>
+- Discord &nbsp; `notabdu11ah`
+- Email &nbsp; [abdullah5j009@gmail.com](mailto:abdullah5j009@gmail.com)
+- LinkedIn &nbsp; [Muhammad Abdullah](https://www.linkedin.com/in/muhammadabdullah5j)
 
-</div>
+<br>
 
----
-
-### Hack The Box
-
-<div align="center">
-
-<a href="https://app.hackthebox.com/users/2654143">
-  <strong>View Hack The Box Profile →</strong>
-</a>
-
-</div>
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=abdullah-5j&theme=github-dark-blue&hide_border=true&background=0D1117&ring=A9B1BA&fire=A9B1BA&currStreakLabel=A9B1BA&sideLabels=8b949e&dates=8b949e" width="60%" alt="GitHub Streak" />
-
-</div>
-
----
-
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=abdullah-5j&color=A9B1BA&style=flat-square&label=Profile+Views" alt="Profile Views" />
-
-</div>
+<p align="center">
+  <sub>Curious.</sub>
+</p>
